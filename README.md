@@ -1,4 +1,4 @@
-This repository releases a dataset of 80 WiFi bandwidth traces collected in November 2023 in Beijing, China. Please feel free to use these traces.
+This repository releases a dataset of 80 WiFi bandwidth traces collected in November 2023 in Beijing, China.
 
 ## Measurement Methodology 
 
@@ -30,6 +30,4 @@ Trace data format (each line in a trace): ``[Timestamp (s)]\t[Bandwidth (Mbps)]`
 
 ## License
 
-The software source code is licensed under [MITNC-1.0](LICENSE) starting with the relicensing commit. The README and research materials (`traces/` and `trace_bw_cdf.png`) remain under the [MIT License](LICENSE-MIT).
-
-This change does not alter the MIT license for [the prior revision](https://github.com/GreenLv/Solis-WiFi-Trace/tree/1f5ec3b61633cb5679f43ae90327ac48e829001c) or previously distributed copies.
+The source code, documentation, and research materials, including the traces in `traces/` and the accompanying `trace_bw_cdf.png`, are available under [MITNC-1.0](LICENSE) in this revision. Earlier MIT grants remain in effect: see the [original MIT revision](https://github.com/GreenLv/Solis-WiFi-Trace/tree/1f5ec3b61633cb5679f43ae90327ac48e829001c) and the [previous revision with MIT-licensed data](https://github.com/GreenLv/Solis-WiFi-Trace/tree/a14dd19ba7b78fcfe1f30f43227f77c872e10051). Third-party materials are not relicensed.
