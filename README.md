@@ -27,3 +27,9 @@ File name format: ``wifi_[location]_[time].txt``
 - ``[time]``: start time of a trace (GMT+8); the format in Python is "%y%m%d-%H%M%S"
 
 Trace data format (each line in a trace): ``[Timestamp (s)]\t[Bandwidth (Mbps)]``
+
+## License
+
+The software source code is licensed under [MITNC-1.0](LICENSE) starting with the relicensing commit. The README and research materials (`traces/` and `trace_bw_cdf.png`) remain under the [MIT License](LICENSE-MIT).
+
+This change does not alter the MIT license for [the prior revision](https://github.com/GreenLv/Solis-WiFi-Trace/tree/1f5ec3b61633cb5679f43ae90327ac48e829001c) or previously distributed copies.
