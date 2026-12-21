@@ -30,4 +30,4 @@ Trace data format (each line in a trace): ``[Timestamp (s)]\t[Bandwidth (Mbps)]`
 
 ## License
 
-The source code, documentation, and research materials, including the traces in `traces/` and the accompanying `trace_bw_cdf.png`, are available under [MITNC-1.0](LICENSE) in this revision. Earlier MIT grants remain in effect: see the [original MIT revision](https://github.com/GreenLv/Solis-WiFi-Trace/tree/1f5ec3b61633cb5679f43ae90327ac48e829001c) and the [previous revision with MIT-licensed data](https://github.com/GreenLv/Solis-WiFi-Trace/tree/a14dd19ba7b78fcfe1f30f43227f77c872e10051). Third-party materials are not relicensed.
+The source code, documentation, and research materials, including the traces in `traces/` and the accompanying `trace_bw_cdf.png`, are available under [MITNC-1.0](LICENSE) in this revision. This change does not affect rights previously granted. Third-party materials are not relicensed.
